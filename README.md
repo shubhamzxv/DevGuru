@@ -360,3 +360,5 @@ npm run validate && npm run typecheck && npm run lint && npx prettier --check . 
 ---
 
 **Docs**: [docs/deploy.md](docs/deploy.md) (all deploy options, CSP, caching) · [docs/login.md](docs/login.md) (login, bucket setup, security) · [docs/syllabus.md](docs/syllabus.md) (all topics) · [infra/README.md](infra/README.md) (CDK)
+
+Shubham Kumar
